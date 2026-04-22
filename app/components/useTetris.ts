@@ -24,7 +24,7 @@ export function useTetris() {
   const [isActive, setIsActive] = useState(false);
   const [time, setTime] = useState(0); // in milliseconds
 
-  const requestRef = useRef<number>();
+  const requestRef = useRef<number | null>(null);
   const lastTimeRef = useRef<number>(0);
   const dropCounterRef = useRef<number>(0);
 
