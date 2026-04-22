@@ -95,11 +95,6 @@ export default function Home() {
   const saveToGoogleSheets = async (data: { name: string; time: number }) => {
     // 1단계에서 복사한 웹 앱 URL을 아래 따옴표 안에 붙여넣으세요!
     const APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycby952RmQRG6Q5ELb-a9Jo1_cV7HZN5dSlDpaOPIJWKsbXdhbDubo3IGu7YnUkElDmYu/exec';
-    
-    if (APPS_SCRIPT_URL === 'YOUR_APPS_SCRIPT_URL_HERE') {
-      console.warn('Google Sheets URL이 설정되지 않았습니다.');
-      return;
-    }
 
     try {
       // 구글 시트가 가장 잘 읽을 수 있는 폼 데이터(URLSearchParams) 형식으로 변환합니다.
